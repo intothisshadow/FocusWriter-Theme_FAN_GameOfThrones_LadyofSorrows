@@ -15,8 +15,8 @@ A custom theme for [FocusWriter](https://gottcode.org/focuswriter/), designed to
 ---
 ## ✨ Features
 
-* **Fandom or Stock/Original:** Fandom
-* **Subject:** Game of Thrones - Sansa Stark
+* **Fandom:** Game of Thrones
+* **Subject:** Sansa Stark
 
 
 ## 🚀 Installation
